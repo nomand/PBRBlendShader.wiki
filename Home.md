@@ -20,3 +20,10 @@ All the materials have a form of `height`, `contrast`, `blend noise` and `debug`
 * Debug lets you preview the current blend with Red/Green channel overlay.
 
 ![BlendWet](https://github.com/nomand/PBRBlendShader/blob/master/Documentation/WET02.gif)
+
+There are four variants currently in the set:
+
+* **BlendTwo** Blends two PBR materials together. `extremely broken right now, help`.
+* **BlendWet**: Paint wentess / water onto a PBR material.
+* **BlendRough**: Paint additional roughness onto a PBR material,  maintaining base heigtmap.
+* **BlendBase**: Paint additional albedo onto a PBR material, maintaining base heigtmap.
